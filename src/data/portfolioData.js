@@ -1,5 +1,5 @@
 // ============================================================
-// portfolioData.js — Centralized configuration for yusuf's Portfolio
+// portfolioData.js — Centralized configuration for Kanak Kumari's Portfolio
 // All external links, personal info, and content in one place.
 // Update this file to change any content across the entire site.
 // ============================================================
@@ -200,6 +200,41 @@ export const contentCreation = {
 };
 export const internshipsList = [
   {
+    organization: "IBM SkillsBuild (via AICTE & CSRBOX)",
+    role: "Data Analytics with AI Intern (Shortlisted)",
+    duration: "August 2026 – Present",
+    skills: [
+      "Data Analytics",
+      "Generative AI Models",
+      "JSON Parsing",
+      "Data Cleansing"
+    ],
+    tech: [
+      "Python",
+      "Mistral-7B",
+      "SQL",
+      "Git & GitHub"
+    ]
+  },
+
+  {
+    organization: "Deloitte Australia (Forage)",
+    role: "Technology Virtual Job Simulation",
+    duration: "2026",
+    skills: [
+      "Technology Consulting",
+      "Problem Solving",
+      "Software Development",
+      "Professional Communication"
+    ],
+    tech: [
+      "Software Engineering",
+      "Cyber Security",
+      "Business Technology"
+    ]
+  },
+
+  {
     organization: "CodeVedx",
     role: "Virtual Web Development Intern",
     duration: "2026 (2 Months)",
@@ -216,23 +251,6 @@ export const internshipsList = [
       "JavaScript",
       "React",
       "Git & GitHub"
-    ]
-  },
-
-  {
-    organization: "Deloitte Australia (Forage)",
-    role: "Technology Virtual Job Simulation",
-    duration: "2026",
-    skills: [
-      "Problem Solving",
-      "Software Development",
-      "Technology Consulting",
-      "Professional Communication"
-    ],
-    tech: [
-      "Software Engineering",
-      "Cyber Security",
-      "Business Technology"
     ]
   }
 ];
